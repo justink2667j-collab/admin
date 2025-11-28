@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Portal | Certificates Approval</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+
+<body data-page="certificates">
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="brand">
+                <strong>Admin</strong>
+                <span>Control</span>
+            </div>
+            <nav class="nav">
+                <a class="nav-link" data-page="dashboard" href="../dashboard.html">Dashboard</a>
+                <a class="nav-link" data-page="profile" href="profile.html">Profile</a>
+                <a class="nav-link" data-page="faculty" href="faculty.html">Faculty</a>
+                <a class="nav-link" data-page="students" href="students.html">Students</a>
+                <a class="nav-link" data-page="subjects" href="subjects.html">Subjects</a>
+                <a class="nav-link" data-page="attendance" href="attendance.html">Attendance</a>
+                <a class="nav-link" data-page="assignments" href="assignments.html">Assignments</a>
+                <a class="nav-link" data-page="materials" href="materials.html">Materials</a>
+                <a class="nav-link" data-page="marks" href="marks.html">Marks</a>
+                <a class="nav-link" data-page="timetable" href="timetable.html">Timetable</a>
+                <a class="nav-link" data-page="certificates" href="certificates.html">Certificates</a>
+                <a class="nav-link" data-page="query" href="query.html">Query Box</a>
+                <a class="nav-link" data-page="leave" href="leave.html">Leave</a>
+                <a class="nav-link" data-page="notifications" href="notifications.html">Notifications</a>
+                <a class="nav-link" data-page="settings" href="settings.html">Settings</a>
+            </nav>
+            <div class="sidebar-footer">
+                <a class="btn danger-btn" href="../index.html">Logout</a>
+            </div>
+        </aside>
+        <div class="main-section">
+            <header class="topbar">
+                <button id="menu-toggle" aria-label="Toggle sidebar">
+                    <span class="menu-icon"></span>
+                </button>
+                <div class="page-title">
+                    <h1>Certificates Approval</h1>
+                    <p>Approve/reject student certificate requests</p>
+                </div>
+                <div class="topbar-profile">
+                    <div class="profile-info">
+                        <p class="name">Admin - Neha Rao</p>
+                        <span class="role">Super Administrator</span>
+                    </div>
+                    <div class="avatar">NR</div>
+                </div>
+            </header>
+            <main class="content">
+                <section class="panel">
+                    <div class="panel-header">
+                        <h3>Upload Digital Signature</h3>
+                    </div>
+                    <form class="form-grid">
+                        <div class="form-group full-width">
+                            <label for="signatureFile">Signature File</label>
+                            <input type="file" id="signatureFile" accept=".png">
+                        </div>
+                        <div class="form-actions">
+                            <button class="btn primary-btn" type="submit">Upload Signature</button>
+                        </div>
+                    </form>
+                </section>
+
+                <section class="panel">
+                    <div class="panel-header">
+                        <h3>Requests Queue</h3>
+                    </div>
+                    <div class="responsive-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Student</th>
+                                    <th>Certificate</th>
+                                    <th>Reason</th>
+                                    <th>Status</th>
+                                    <th>Documents</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Aditi Sharma</td>
+                                    <td>Bonafide</td>
+                                    <td>Scholarship</td>
+                                    <td><span class="badge warning">Pending</span></td>
+                                    <td><button class="btn secondary-btn btn-small">Download</button></td>
+                                    <td>
+                                        <button class="btn primary-btn btn-small">Approve</button>
+                                        <button class="btn ghost-btn btn-small">Reject</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Rahul Menon</td>
+                                    <td>Study</td>
+                                    <td>Visa</td>
+                                    <td><span class="badge success">Approved</span></td>
+                                    <td><button class="btn secondary-btn btn-small">Download</button></td>
+                                    <td>
+                                        <button class="btn secondary-btn btn-small">Reissue</button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
+

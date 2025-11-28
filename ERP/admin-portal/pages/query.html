@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Portal | Query Box</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+
+<body data-page="query">
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="brand">
+                <strong>Admin</strong>
+                <span>Control</span>
+            </div>
+            <nav class="nav">
+                <a class="nav-link" data-page="dashboard" href="../dashboard.html">Dashboard</a>
+                <a class="nav-link" data-page="profile" href="profile.html">Profile</a>
+                <a class="nav-link" data-page="faculty" href="faculty.html">Faculty</a>
+                <a class="nav-link" data-page="students" href="students.html">Students</a>
+                <a class="nav-link" data-page="subjects" href="subjects.html">Subjects</a>
+                <a class="nav-link" data-page="attendance" href="attendance.html">Attendance</a>
+                <a class="nav-link" data-page="assignments" href="assignments.html">Assignments</a>
+                <a class="nav-link" data-page="materials" href="materials.html">Materials</a>
+                <a class="nav-link" data-page="marks" href="marks.html">Marks</a>
+                <a class="nav-link" data-page="timetable" href="timetable.html">Timetable</a>
+                <a class="nav-link" data-page="certificates" href="certificates.html">Certificates</a>
+                <a class="nav-link" data-page="query" href="query.html">Query Box</a>
+                <a class="nav-link" data-page="leave" href="leave.html">Leave</a>
+                <a class="nav-link" data-page="notifications" href="notifications.html">Notifications</a>
+                <a class="nav-link" data-page="settings" href="settings.html">Settings</a>
+            </nav>
+            <div class="sidebar-footer">
+                <a class="btn danger-btn" href="../index.html">Logout</a>
+            </div>
+        </aside>
+        <div class="main-section">
+            <header class="topbar">
+                <button id="menu-toggle" aria-label="Toggle sidebar">
+                    <span class="menu-icon"></span>
+                </button>
+                <div class="page-title">
+                    <h1>Query Box</h1>
+                    <p>Respond to student issues and close tickets</p>
+                </div>
+                <div class="topbar-profile">
+                    <div class="profile-info">
+                        <p class="name">Admin - Neha Rao</p>
+                        <span class="role">Super Administrator</span>
+                    </div>
+                    <div class="avatar">NR</div>
+                </div>
+            </header>
+            <main class="content">
+                <section class="split-grid">
+                    <div class="panel">
+                        <div class="panel-header">
+                            <h3>Incoming Queries</h3>
+                        </div>
+                        <ul class="query-list">
+                            <li class="query-item">
+                                <div>
+                                    <h4>Attendance correction</h4>
+                                    <p>Rahul Menon · AI lecture on 15 Nov missing</p>
+                                    <small>Status: Pending</small>
+                                </div>
+                                <div class="query-actions">
+                                    <button class="btn secondary-btn btn-small">Reply</button>
+                                    <button class="btn ghost-btn btn-small">Delete</button>
+                                </div>
+                            </li>
+                            <li class="query-item">
+                                <div>
+                                    <h4>Assignment feedback</h4>
+                                    <p>Aditi Sharma · Need rubric for AI project.</p>
+                                    <small>Status: Resolved</small>
+                                </div>
+                                <div class="query-actions">
+                                    <span class="badge success">Closed</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="panel">
+                        <div class="panel-header">
+                            <h3>Reply / Update Status</h3>
+                        </div>
+                        <form class="form-grid" data-validate="true">
+                            <div class="form-group">
+                                <label for="queryStudent">Student</label>
+                                <input type="text" id="queryStudent" placeholder="Enter student name" required>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="queryResponse">Response</label>
+                                <textarea id="queryResponse" rows="3" placeholder="Type response" required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="queryStatus">Status</label>
+                                <select id="queryStatus" required>
+                                    <option>Pending</option>
+                                    <option>Resolved</option>
+                                    <option>Escalated</option>
+                                </select>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="queryAttachment">Attachment</label>
+                                <input type="file" id="queryAttachment" accept=".pdf,.jpg">
+                            </div>
+                            <div class="form-actions">
+                                <button class="btn primary-btn" type="submit">Send Reply</button>
+                                <button class="btn ghost-btn" type="reset">Reset</button>
+                            </div>
+                        </form>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
+

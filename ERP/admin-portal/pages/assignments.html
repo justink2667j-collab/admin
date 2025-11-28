@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Portal | Assignments</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+
+<body data-page="assignments">
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="brand">
+                <strong>Admin</strong>
+                <span>Control</span>
+            </div>
+            <nav class="nav">
+                <a class="nav-link" data-page="dashboard" href="../dashboard.html">Dashboard</a>
+                <a class="nav-link" data-page="profile" href="profile.html">Profile</a>
+                <a class="nav-link" data-page="faculty" href="faculty.html">Faculty</a>
+                <a class="nav-link" data-page="students" href="students.html">Students</a>
+                <a class="nav-link" data-page="subjects" href="subjects.html">Subjects</a>
+                <a class="nav-link" data-page="attendance" href="attendance.html">Attendance</a>
+                <a class="nav-link" data-page="assignments" href="assignments.html">Assignments</a>
+                <a class="nav-link" data-page="materials" href="materials.html">Materials</a>
+                <a class="nav-link" data-page="marks" href="marks.html">Marks</a>
+                <a class="nav-link" data-page="timetable" href="timetable.html">Timetable</a>
+                <a class="nav-link" data-page="certificates" href="certificates.html">Certificates</a>
+                <a class="nav-link" data-page="query" href="query.html">Query Box</a>
+                <a class="nav-link" data-page="leave" href="leave.html">Leave</a>
+                <a class="nav-link" data-page="notifications" href="notifications.html">Notifications</a>
+                <a class="nav-link" data-page="settings" href="settings.html">Settings</a>
+            </nav>
+            <div class="sidebar-footer">
+                <a class="btn danger-btn" href="../index.html">Logout</a>
+            </div>
+        </aside>
+        <div class="main-section">
+            <header class="topbar">
+                <button id="menu-toggle" aria-label="Toggle sidebar">
+                    <span class="menu-icon"></span>
+                </button>
+                <div class="page-title">
+                    <h1>Assignments Control</h1>
+                    <p>Create assignments, track submissions, and grade</p>
+                </div>
+                <div class="topbar-profile">
+                    <div class="profile-info">
+                        <p class="name">Admin - Neha Rao</p>
+                        <span class="role">Super Administrator</span>
+                    </div>
+                    <div class="avatar">NR</div>
+                </div>
+            </header>
+            <main class="content">
+                <section class="panel">
+                    <div class="panel-header">
+                        <h3>Assignment Builder</h3>
+                        <label class="upload-chip">
+                            <input type="file" accept=".pdf,.docx" id="assignmentFile">
+                            Upload Instructions
+                        </label>
+                    </div>
+                    <form class="form-grid" data-validate="true">
+                        <div class="form-group">
+                            <label for="assignmentTitle">Title</label>
+                            <input type="text" id="assignmentTitle" placeholder="AI Mini Project" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="assignmentSubject">Subject</label>
+                            <select id="assignmentSubject" required>
+                                <option value="">Select</option>
+                                <option>AI</option>
+                                <option>OS</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="assignmentDeadline">Deadline</label>
+                            <input type="datetime-local" id="assignmentDeadline" required>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="assignmentDescription">Description</label>
+                            <textarea id="assignmentDescription" rows="3" placeholder="Add instructions" required></textarea>
+                        </div>
+                        <div class="form-actions">
+                            <button class="btn primary-btn" type="submit">Publish Assignment</button>
+                            <button class="btn ghost-btn" type="reset">Clear</button>
+                        </div>
+                    </form>
+                </section>
+
+                <section class="split-grid">
+                    <div class="panel">
+                        <div class="panel-header">
+                            <h3>Assignments</h3>
+                        </div>
+                        <div class="responsive-table">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Title</th>
+                                        <th>Subject</th>
+                                        <th>Due</th>
+                                        <th>Status</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>AI Mini Project</td>
+                                        <td>AI</td>
+                                        <td>24 Nov</td>
+                                        <td><span class="badge warning">Open</span></td>
+                                        <td>
+                                            <button class="btn secondary-btn btn-small">Edit</button>
+                                            <button class="btn ghost-btn btn-small">Delete</button>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>OS Lab 4</td>
+                                        <td>OS</td>
+                                        <td>20 Nov</td>
+                                        <td><span class="badge success">Closed</span></td>
+                                        <td>
+                                            <button class="btn secondary-btn btn-small">Grade</button>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="panel">
+                        <div class="panel-header">
+                            <h3>Recent Submissions</h3>
+                        </div>
+                        <ul class="notification-list">
+                            <li>
+                                <span class="badge info">AI</span>
+                                <div>
+                                    <p>Rahul Menon uploaded AI Mini Project.zip</p>
+                                    <small>Grade: Pending</small>
+                                </div>
+                                <button class="btn secondary-btn btn-small">Grade</button>
+                            </li>
+                            <li>
+                                <span class="badge info">OS</span>
+                                <div>
+                                    <p>Aanya Nair submitted OS Lab Report</p>
+                                    <small>Grade: A</small>
+                                </div>
+                                <button class="btn secondary-btn btn-small">Edit Grade</button>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
+

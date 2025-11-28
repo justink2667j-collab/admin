@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal | Timetable</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+
+<body data-page="timetable">
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="brand">
+                <span>Student</span>
+                <strong>Portal</strong>
+            </div>
+            <nav class="nav">
+                <a class="nav-link" data-page="dashboard" href="../dashboard.html">Dashboard</a>
+                <a class="nav-link" data-page="profile" href="profile.html">Profile</a>
+                <a class="nav-link" data-page="subjects" href="subjects.html">Subjects</a>
+                <a class="nav-link" data-page="attendance" href="attendance.html">Attendance</a>
+                <a class="nav-link" data-page="assignments" href="assignments.html">Assignments</a>
+                <a class="nav-link" data-page="materials" href="materials.html">Study Materials</a>
+                <a class="nav-link" data-page="marks" href="marks.html">Marks</a>
+                <a class="nav-link" data-page="timetable" href="timetable.html">Timetable</a>
+                <a class="nav-link" data-page="certificates" href="certificates.html">Certificates</a>
+                <a class="nav-link" data-page="query" href="query.html">Query Box</a>
+                <a class="nav-link" data-page="leave" href="leave.html">Leave</a>
+                <a class="nav-link" data-page="notifications" href="notifications.html">Notifications</a>
+            </nav>
+            <div class="sidebar-footer">
+                <a class="btn ghost-btn" href="../index.html">Logout</a>
+            </div>
+        </aside>
+        <div class="main-section">
+            <header class="topbar">
+                <button id="menu-toggle" aria-label="Toggle sidebar">
+                    <span class="menu-icon"></span>
+                </button>
+                <div class="page-title">
+                    <h1>Weekly Timetable</h1>
+                    <p>View classes, labs, and upcoming exams</p>
+                </div>
+                <div class="topbar-profile">
+                    <div class="profile-info">
+                        <p class="name">Aanya Nair</p>
+                        <span class="role">B.Tech CSE</span>
+                    </div>
+                    <div class="avatar">AN</div>
+                </div>
+            </header>
+            <main class="content">
+                <section class="panel timetable-panel">
+                    <div class="panel-header">
+                        <h3>Class Schedule</h3>
+                    </div>
+                    <div class="responsive-table">
+                        <table class="timetable-table">
+                            <thead>
+                                <tr>
+                                    <th>Day</th>
+                                    <th>9-10 AM</th>
+                                    <th>10-11 AM</th>
+                                    <th>11-12 PM</th>
+                                    <th>1-2 PM</th>
+                                    <th>2-3 PM</th>
+                                    <th>3-4 PM</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Monday</td>
+                                    <td>AI · Dr. Priya</td>
+                                    <td>OS · Prof. Jatin</td>
+                                    <td>DBMS · Dr. Naveen</td>
+                                    <td>Break</td>
+                                    <td>AI Lab · Lab 2</td>
+                                    <td>AI Lab · Lab 2</td>
+                                </tr>
+                                <tr>
+                                    <td>Tuesday</td>
+                                    <td>DBMS</td>
+                                    <td>CN</td>
+                                    <td>OS</td>
+                                    <td>Break</td>
+                                    <td>Elective</td>
+                                    <td>Tutorial</td>
+                                </tr>
+                                <tr>
+                                    <td>Wednesday</td>
+                                    <td>AI</td>
+                                    <td>DBMS</td>
+                                    <td>OS Lab</td>
+                                    <td>Break</td>
+                                    <td>OS Lab</td>
+                                    <td>Project</td>
+                                </tr>
+                                <tr>
+                                    <td>Thursday</td>
+                                    <td>Elective</td>
+                                    <td>CN</td>
+                                    <td>AI</td>
+                                    <td>Break</td>
+                                    <td>DBMS Lab</td>
+                                    <td>DBMS Lab</td>
+                                </tr>
+                                <tr>
+                                    <td>Friday</td>
+                                    <td>OS</td>
+                                    <td>AI</td>
+                                    <td>DBMS</td>
+                                    <td>Break</td>
+                                    <td>Mentoring</td>
+                                    <td>Sports</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section class="panel">
+                    <div class="panel-header">
+                        <h3>Exam Timetable</h3>
+                    </div>
+                    <div class="responsive-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Time</th>
+                                    <th>Subject</th>
+                                    <th>Venue</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>05 Dec</td>
+                                    <td>09:30 AM</td>
+                                    <td>Artificial Intelligence</td>
+                                    <td>Main Block 204</td>
+                                </tr>
+                                <tr>
+                                    <td>07 Dec</td>
+                                    <td>09:30 AM</td>
+                                    <td>Operating Systems</td>
+                                    <td>Main Block 202</td>
+                                </tr>
+                                <tr>
+                                    <td>09 Dec</td>
+                                    <td>09:30 AM</td>
+                                    <td>Database Management</td>
+                                    <td>Main Block 205</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="view-note">Timetables are read-only. Keep track for planning.</p>
+                </section>
+            </main>
+        </div>
+    </div>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
+

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Portal | Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style/style.css">
+</head>
+
+<body data-page="dashboard">
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="brand">
+                <span>Faculty</span>
+                <strong>Portal</strong>
+            </div>
+            <nav class="nav">
+                <a class="nav-link" data-page="dashboard" href="dashboard.html">Dashboard</a>
+                <a class="nav-link" data-page="profile" href="pages/profile.html">Profile</a>
+                <a class="nav-link" data-page="students" href="pages/students.html">Students</a>
+                <a class="nav-link" data-page="attendance" href="pages/attendance.html">Attendance</a>
+                <a class="nav-link" data-page="assignments" href="pages/assignments.html">Assignments</a>
+                <a class="nav-link" data-page="materials" href="pages/materials.html">Study Materials</a>
+                <a class="nav-link" data-page="marks" href="pages/marks.html">Marks</a>
+                <a class="nav-link" data-page="timetable" href="pages/timetable.html">Timetable</a>
+                <a class="nav-link" data-page="certificates" href="pages/certificates.html">Certificates</a>
+                <a class="nav-link" data-page="query" href="pages/query.html">Query Box</a>
+                <a class="nav-link" data-page="leave" href="pages/leave.html">Leave</a>
+                <a class="nav-link" data-page="notifications" href="pages/notifications.html">Notifications</a>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="index.html" class="btn ghost-btn">Logout</a>
+            </div>
+        </aside>
+        <div class="main-section">
+            <header class="topbar">
+                <button id="menu-toggle" aria-label="Toggle sidebar">
+                    <span class="menu-icon"></span>
+                </button>
+                <div class="page-title">
+                    <h1>Dashboard Overview</h1>
+                    <p>Quick snapshot of academic activities</p>
+                </div>
+                <div class="topbar-profile">
+                    <div class="profile-info">
+                        <p class="name">Dr. Priya Sharma</p>
+                        <span class="role">Associate Professor</span>
+                    </div>
+                    <div class="avatar">PS</div>
+                </div>
+            </header>
+            <main class="content">
+                <section class="cards-grid">
+                    <article class="card accent attendance">
+                        <div>
+                            <p>Attendance</p>
+                            <h2>96%</h2>
+                        </div>
+                        <small>Updated today</small>
+                    </article>
+                    <article class="card accent assignments">
+                        <div>
+                            <p>Assignments</p>
+                            <h2>04 Pending</h2>
+                        </div>
+                        <small>Due this week</small>
+                    </article>
+                    <article class="card accent materials">
+                        <div>
+                            <p>Study Materials</p>
+                            <h2>12 Files</h2>
+                        </div>
+                        <small>Last uploaded 1h ago</small>
+                    </article>
+                    <article class="card accent marks">
+                        <div>
+                            <p>Marks</p>
+                            <h2>2 Sections</h2>
+                        </div>
+                        <small>Needs review</small>
+                    </article>
+                    <article class="card accent timetable">
+                        <div>
+                            <p>Timetable</p>
+                            <h2>6 Lectures</h2>
+                        </div>
+                        <small>Next class 9:00 AM</small>
+                    </article>
+                    <article class="card accent leave">
+                        <div>
+                            <p>Leave Requests</p>
+                            <h2>03 New</h2>
+                        </div>
+                        <small>Respond soon</small>
+                    </article>
+                    <article class="card accent notifications">
+                        <div>
+                            <p>Notifications</p>
+                            <h2>08</h2>
+                        </div>
+                        <small>Unread alerts</small>
+                    </article>
+                </section>
+
+                <section class="split-grid">
+                    <div class="panel">
+                        <div class="panel-header">
+                            <h3>Upcoming Deadlines</h3>
+                            <button class="dropdown-toggle" type="button">Filter</button>
+                            <div class="dropdown-menu">
+                                <button type="button">All</button>
+                                <button type="button">Assignments</button>
+                                <button type="button">Exams</button>
+                            </div>
+                        </div>
+                        <ul class="timeline">
+                            <li>
+                                <span>Assignment 3</span>
+                                <p>Due: 24 Nov, 10:00 AM</p>
+                            </li>
+                            <li>
+                                <span>Internal Marks Submission</span>
+                                <p>Due: 26 Nov, 5:00 PM</p>
+                            </li>
+                            <li>
+                                <span>Attendance Report</span>
+                                <p>Due: 30 Nov, 11:59 PM</p>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="panel">
+                        <div class="panel-header">
+                            <h3>Recent Notifications</h3>
+                        </div>
+                        <ul class="notification-list">
+                            <li>
+                                <span class="badge success">New</span>
+                                <div>
+                                    <p>Timetable updated for Section B.</p>
+                                    <small>5 mins ago</small>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="badge warning">Alert</span>
+                                <div>
+                                    <p>3 assignment submissions pending review.</p>
+                                    <small>1 hour ago</small>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="badge info">Info</span>
+                                <div>
+                                    <p>Attendance sync completed successfully.</p>
+                                    <small>Yesterday</small>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
+

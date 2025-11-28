@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Portal | Assignments</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+
+<body data-page="assignments">
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="brand">
+                <span>Faculty</span>
+                <strong>Portal</strong>
+            </div>
+            <nav class="nav">
+                <a class="nav-link" data-page="dashboard" href="../dashboard.html">Dashboard</a>
+                <a class="nav-link" data-page="profile" href="profile.html">Profile</a>
+                <a class="nav-link" data-page="students" href="students.html">Students</a>
+                <a class="nav-link" data-page="attendance" href="attendance.html">Attendance</a>
+                <a class="nav-link" data-page="assignments" href="assignments.html">Assignments</a>
+                <a class="nav-link" data-page="materials" href="materials.html">Study Materials</a>
+                <a class="nav-link" data-page="marks" href="marks.html">Marks</a>
+                <a class="nav-link" data-page="timetable" href="timetable.html">Timetable</a>
+                <a class="nav-link" data-page="certificates" href="certificates.html">Certificates</a>
+                <a class="nav-link" data-page="query" href="query.html">Query Box</a>
+                <a class="nav-link" data-page="leave" href="leave.html">Leave</a>
+                <a class="nav-link" data-page="notifications" href="notifications.html">Notifications</a>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="../index.html" class="btn ghost-btn">Logout</a>
+            </div>
+        </aside>
+        <div class="main-section">
+            <header class="topbar">
+                <button id="menu-toggle" aria-label="Toggle sidebar">
+                    <span class="menu-icon"></span>
+                </button>
+                <div class="page-title">
+                    <h1>Assignments</h1>
+                    <p>Create, publish, and grade student assignments</p>
+                </div>
+                <div class="topbar-profile">
+                    <div class="profile-info">
+                        <p class="name">Dr. Priya Sharma</p>
+                        <span class="role">Associate Professor</span>
+                    </div>
+                    <div class="avatar">PS</div>
+                </div>
+            </header>
+            <main class="content">
+                <section class="panel">
+                    <div class="panel-header">
+                        <h3>Upload New Assignment</h3>
+                    </div>
+                    <form class="form-grid" data-validate="true">
+                        <div class="form-group">
+                            <label for="assignmentTitle">Title</label>
+                            <input type="text" id="assignmentTitle" placeholder="e.g., Data Structures Assignment 3" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="assignmentClass">Class</label>
+                            <select id="assignmentClass" required>
+                                <option value="">Select class</option>
+                                <option value="cse3a">CSE 3A</option>
+                                <option value="cse3b">CSE 3B</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="deadline">Deadline</label>
+                            <input type="datetime-local" id="deadline" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="assignmentFile">Attachment</label>
+                            <input type="file" id="assignmentFile" accept=".pdf,.docx" required>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="assignmentDescription">Description</label>
+                            <textarea id="assignmentDescription" rows="3" placeholder="Provide instructions..."></textarea>
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit" class="btn primary-btn">Publish</button>
+                            <button type="reset" class="btn ghost-btn">Reset</button>
+                        </div>
+                    </form>
+                </section>
+
+                <section class="split-grid">
+                    <div class="panel">
+                        <div class="panel-header">
+                            <h3>Recent Assignments</h3>
+                        </div>
+                        <div class="responsive-table">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Title</th>
+                                        <th>Class</th>
+                                        <th>Deadline</th>
+                                        <th>Submissions</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Algorithms Lab 2</td>
+                                        <td>CSE 3A</td>
+                                        <td>24 Nov, 11:59 PM</td>
+                                        <td>28/36</td>
+                                        <td><span class="badge warning">Pending</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>OS Mini Project</td>
+                                        <td>CSE 3B</td>
+                                        <td>26 Nov, 05:00 PM</td>
+                                        <td>18/36</td>
+                                        <td><span class="badge info">Open</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>DBMS Quiz Prep</td>
+                                        <td>CSE 3A</td>
+                                        <td>20 Nov, 09:00 AM</td>
+                                        <td>36/36</td>
+                                        <td><span class="badge success">Closed</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="panel">
+                        <div class="panel-header">
+                            <h3>Grade Submissions</h3>
+                        </div>
+                        <ul class="notification-list">
+                            <li>
+                                <span class="badge info">Section A</span>
+                                <div>
+                                    <p>Algorithms Lab 2 - 8 submissions to grade.</p>
+                                    <button class="btn secondary-btn btn-small">Grade Now</button>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="badge info">Section B</span>
+                                <div>
+                                    <p>OS Mini Project - 18 submissions pending.</p>
+                                    <button class="btn secondary-btn btn-small">Review</button>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
+

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal | Query Box</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+
+<body data-page="query">
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="brand">
+                <span>Student</span>
+                <strong>Portal</strong>
+            </div>
+            <nav class="nav">
+                <a class="nav-link" data-page="dashboard" href="../dashboard.html">Dashboard</a>
+                <a class="nav-link" data-page="profile" href="profile.html">Profile</a>
+                <a class="nav-link" data-page="subjects" href="subjects.html">Subjects</a>
+                <a class="nav-link" data-page="attendance" href="attendance.html">Attendance</a>
+                <a class="nav-link" data-page="assignments" href="assignments.html">Assignments</a>
+                <a class="nav-link" data-page="materials" href="materials.html">Study Materials</a>
+                <a class="nav-link" data-page="marks" href="marks.html">Marks</a>
+                <a class="nav-link" data-page="timetable" href="timetable.html">Timetable</a>
+                <a class="nav-link" data-page="certificates" href="certificates.html">Certificates</a>
+                <a class="nav-link" data-page="query" href="query.html">Query Box</a>
+                <a class="nav-link" data-page="leave" href="leave.html">Leave</a>
+                <a class="nav-link" data-page="notifications" href="notifications.html">Notifications</a>
+            </nav>
+            <div class="sidebar-footer">
+                <a class="btn ghost-btn" href="../index.html">Logout</a>
+            </div>
+        </aside>
+        <div class="main-section">
+            <header class="topbar">
+                <button id="menu-toggle" aria-label="Toggle sidebar">
+                    <span class="menu-icon"></span>
+                </button>
+                <div class="page-title">
+                    <h1>Student Query Desk</h1>
+                    <p>Raise queries and view faculty replies</p>
+                </div>
+                <div class="topbar-profile">
+                    <div class="profile-info">
+                        <p class="name">Aanya Nair</p>
+                        <span class="role">B.Tech CSE</span>
+                    </div>
+                    <div class="avatar">AN</div>
+                </div>
+            </header>
+            <main class="content">
+                <section class="split-grid">
+                    <div class="panel">
+                        <div class="panel-header">
+                            <h3>Previous Queries</h3>
+                        </div>
+                        <ul class="query-list">
+                            <li class="query-item">
+                                <div>
+                                    <h4>Attendance clarification</h4>
+                                    <p>Request to update OS attendance for 12 Nov.</p>
+                                    <small>Faculty Reply: Mark updated. Maintain proof.</small>
+                                </div>
+                                <div class="query-actions">
+                                    <button class="btn ghost-btn btn-small">Mark Resolved</button>
+                                </div>
+                            </li>
+                            <li class="query-item">
+                                <div>
+                                    <h4>Library fine dispute</h4>
+                                    <p>Requested waiver for delayed submission.</p>
+                                    <small>Faculty Reply: Approved. Collect new slip.</small>
+                                </div>
+                                <div class="query-actions">
+                                    <span class="badge success">Resolved</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="panel">
+                        <div class="panel-header">
+                            <h3>Raise New Query</h3>
+                        </div>
+                        <form class="form-grid" data-validate="true" data-message-target="#query-message">
+                            <div class="form-group">
+                                <label for="querySubject">Subject / Topic</label>
+                                <input type="text" id="querySubject" placeholder="e.g., Assignment grading" required>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="queryDetails">Message</label>
+                                <textarea id="queryDetails" rows="3" placeholder="Describe your concern..." required></textarea>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="queryFile">Attach File (optional)</label>
+                                <input type="file" id="queryFile" accept=".pdf,.jpg,.png">
+                            </div>
+                            <p class="form-message" id="query-message"></p>
+                            <div class="form-actions">
+                                <button class="btn primary-btn" type="submit">Submit Query</button>
+                                <button class="btn ghost-btn" type="reset">Reset</button>
+                            </div>
+                        </form>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
+

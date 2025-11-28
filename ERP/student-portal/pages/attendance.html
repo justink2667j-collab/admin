@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal | Attendance</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+
+<body data-page="attendance">
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="brand">
+                <span>Student</span>
+                <strong>Portal</strong>
+            </div>
+            <nav class="nav">
+                <a class="nav-link" data-page="dashboard" href="../dashboard.html">Dashboard</a>
+                <a class="nav-link" data-page="profile" href="profile.html">Profile</a>
+                <a class="nav-link" data-page="subjects" href="subjects.html">Subjects</a>
+                <a class="nav-link" data-page="attendance" href="attendance.html">Attendance</a>
+                <a class="nav-link" data-page="assignments" href="assignments.html">Assignments</a>
+                <a class="nav-link" data-page="materials" href="materials.html">Study Materials</a>
+                <a class="nav-link" data-page="marks" href="marks.html">Marks</a>
+                <a class="nav-link" data-page="timetable" href="timetable.html">Timetable</a>
+                <a class="nav-link" data-page="certificates" href="certificates.html">Certificates</a>
+                <a class="nav-link" data-page="query" href="query.html">Query Box</a>
+                <a class="nav-link" data-page="leave" href="leave.html">Leave</a>
+                <a class="nav-link" data-page="notifications" href="notifications.html">Notifications</a>
+            </nav>
+            <div class="sidebar-footer">
+                <a class="btn ghost-btn" href="../index.html">Logout</a>
+            </div>
+        </aside>
+        <div class="main-section">
+            <header class="topbar">
+                <button id="menu-toggle" aria-label="Toggle sidebar">
+                    <span class="menu-icon"></span>
+                </button>
+                <div class="page-title">
+                    <h1>Attendance Analytics</h1>
+                    <p>View subject-wise, date-wise, and period-wise attendance</p>
+                </div>
+                <div class="topbar-profile">
+                    <div class="profile-info">
+                        <p class="name">Aanya Nair</p>
+                        <span class="role">B.Tech CSE</span>
+                    </div>
+                    <div class="avatar">AN</div>
+                </div>
+            </header>
+            <main class="content">
+                <section class="cards-grid">
+                    <article class="card">
+                        <p>Overall Attendance</p>
+                        <h2>92%</h2>
+                        <small>Target: 75%</small>
+                    </article>
+                    <article class="card">
+                        <p>Highest Subject</p>
+                        <h2>AI - 96%</h2>
+                        <small>Consistent presence</small>
+                    </article>
+                    <article class="card">
+                        <p>Lowest Subject</p>
+                        <h2>OS - 84%</h2>
+                        <small>Attend upcoming labs</small>
+                    </article>
+                </section>
+
+                <section class="split-grid">
+                    <div class="panel">
+                        <div class="panel-header">
+                            <h3>Subject-wise Attendance</h3>
+                        </div>
+                        <div class="responsive-table">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Subject</th>
+                                        <th>Percentage</th>
+                                        <th>Classes Conducted</th>
+                                        <th>Classes Attended</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Artificial Intelligence</td>
+                                        <td>96%</td>
+                                        <td>52</td>
+                                        <td>50</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Operating Systems</td>
+                                        <td>84%</td>
+                                        <td>45</td>
+                                        <td>38</td>
+                                    </tr>
+                                    <tr>
+                                        <td>DBMS</td>
+                                        <td>91%</td>
+                                        <td>48</td>
+                                        <td>44</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="panel">
+                        <div class="panel-header">
+                            <h3>Date-wise Record</h3>
+                        </div>
+                        <ul class="timeline">
+                            <li>
+                                <span>19 Nov 2025</span>
+                                <p>Present · 4/4 periods</p>
+                            </li>
+                            <li>
+                                <span>18 Nov 2025</span>
+                                <p>Present · 3/4 periods</p>
+                            </li>
+                            <li>
+                                <span>17 Nov 2025</span>
+                                <p>Absent · OS Lab</p>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+                <p class="view-note">Attendance is read-only. For discrepancies, raise a query with proof.</p>
+            </main>
+        </div>
+    </div>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
+

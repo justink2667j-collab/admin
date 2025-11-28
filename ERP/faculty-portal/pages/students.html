@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Portal | Students</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+
+<body data-page="students">
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="brand">
+                <span>Faculty</span>
+                <strong>Portal</strong>
+            </div>
+            <nav class="nav">
+                <a class="nav-link" data-page="dashboard" href="../dashboard.html">Dashboard</a>
+                <a class="nav-link" data-page="profile" href="profile.html">Profile</a>
+                <a class="nav-link" data-page="students" href="students.html">Students</a>
+                <a class="nav-link" data-page="attendance" href="attendance.html">Attendance</a>
+                <a class="nav-link" data-page="assignments" href="assignments.html">Assignments</a>
+                <a class="nav-link" data-page="materials" href="materials.html">Study Materials</a>
+                <a class="nav-link" data-page="marks" href="marks.html">Marks</a>
+                <a class="nav-link" data-page="timetable" href="timetable.html">Timetable</a>
+                <a class="nav-link" data-page="certificates" href="certificates.html">Certificates</a>
+                <a class="nav-link" data-page="query" href="query.html">Query Box</a>
+                <a class="nav-link" data-page="leave" href="leave.html">Leave</a>
+                <a class="nav-link" data-page="notifications" href="notifications.html">Notifications</a>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="../index.html" class="btn ghost-btn">Logout</a>
+            </div>
+        </aside>
+        <div class="main-section">
+            <header class="topbar">
+                <button id="menu-toggle" aria-label="Toggle sidebar">
+                    <span class="menu-icon"></span>
+                </button>
+                <div class="page-title">
+                    <h1>Student Management</h1>
+                    <p>View classes, student lists, and quick actions</p>
+                </div>
+                <div class="topbar-profile">
+                    <div class="profile-info">
+                        <p class="name">Dr. Priya Sharma</p>
+                        <span class="role">Associate Professor</span>
+                    </div>
+                    <div class="avatar">PS</div>
+                </div>
+            </header>
+            <main class="content">
+                <section class="panel">
+                    <div class="panel-header">
+                        <h3>Class Selection</h3>
+                    </div>
+                    <form class="form-inline" data-validate="true">
+                        <label for="classSelect">Choose Class</label>
+                        <select id="classSelect" required>
+                            <option value="">Select Section</option>
+                            <option value="cs-a">B.Tech CSE - Section A</option>
+                            <option value="cs-b">B.Tech CSE - Section B</option>
+                            <option value="it-a">B.Tech IT - Section A</option>
+                        </select>
+                        <button type="submit" class="btn primary-btn">Load Students</button>
+                    </form>
+                </section>
+
+                <section class="panel">
+                    <div class="panel-header">
+                        <h3>Student List</h3>
+                        <span class="faded">36 students</span>
+                    </div>
+                    <div class="responsive-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Roll No.</th>
+                                    <th>Name</th>
+                                    <th>Email</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>21CS001</td>
+                                    <td>Aarav Kumar</td>
+                                    <td>aarav.kumar@university.edu</td>
+                                    <td><span class="badge success">Active</span></td>
+                                    <td><button class="btn ghost-btn btn-small">View</button></td>
+                                </tr>
+                                <tr>
+                                    <td>21CS014</td>
+                                    <td>Sahana Iyer</td>
+                                    <td>sahana.iyer@university.edu</td>
+                                    <td><span class="badge warning">Hold</span></td>
+                                    <td><button class="btn ghost-btn btn-small">View</button></td>
+                                </tr>
+                                <tr>
+                                    <td>21CS020</td>
+                                    <td>Rahul Menon</td>
+                                    <td>rahul.menon@university.edu</td>
+                                    <td><span class="badge success">Active</span></td>
+                                    <td><button class="btn ghost-btn btn-small">View</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section class="cards-grid">
+                    <article class="card profile-card">
+                        <div class="avatar circle">AK</div>
+                        <h4>Aarav Kumar</h4>
+                        <p>Attendance: 94%</p>
+                        <button class="btn secondary-btn btn-small">View Profile</button>
+                    </article>
+                    <article class="card profile-card">
+                        <div class="avatar circle">SI</div>
+                        <h4>Sahana Iyer</h4>
+                        <p>Assignments Pending: 2</p>
+                        <button class="btn secondary-btn btn-small">View Profile</button>
+                    </article>
+                    <article class="card profile-card">
+                        <div class="avatar circle">RM</div>
+                        <h4>Rahul Menon</h4>
+                        <p>Marks Average: 8.6 CGPA</p>
+                        <button class="btn secondary-btn btn-small">View Profile</button>
+                    </article>
+                </section>
+            </main>
+        </div>
+    </div>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
+

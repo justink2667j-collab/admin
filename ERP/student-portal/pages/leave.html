@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal | Leave</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+
+<body data-page="leave">
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="brand">
+                <span>Student</span>
+                <strong>Portal</strong>
+            </div>
+            <nav class="nav">
+                <a class="nav-link" data-page="dashboard" href="../dashboard.html">Dashboard</a>
+                <a class="nav-link" data-page="profile" href="profile.html">Profile</a>
+                <a class="nav-link" data-page="subjects" href="subjects.html">Subjects</a>
+                <a class="nav-link" data-page="attendance" href="attendance.html">Attendance</a>
+                <a class="nav-link" data-page="assignments" href="assignments.html">Assignments</a>
+                <a class="nav-link" data-page="materials" href="materials.html">Study Materials</a>
+                <a class="nav-link" data-page="marks" href="marks.html">Marks</a>
+                <a class="nav-link" data-page="timetable" href="timetable.html">Timetable</a>
+                <a class="nav-link" data-page="certificates" href="certificates.html">Certificates</a>
+                <a class="nav-link" data-page="query" href="query.html">Query Box</a>
+                <a class="nav-link" data-page="leave" href="leave.html">Leave</a>
+                <a class="nav-link" data-page="notifications" href="notifications.html">Notifications</a>
+            </nav>
+            <div class="sidebar-footer">
+                <a class="btn ghost-btn" href="../index.html">Logout</a>
+            </div>
+        </aside>
+        <div class="main-section">
+            <header class="topbar">
+                <button id="menu-toggle" aria-label="Toggle sidebar">
+                    <span class="menu-icon"></span>
+                </button>
+                <div class="page-title">
+                    <h1>Leave Management</h1>
+                    <p>Apply for leave and track approvals</p>
+                </div>
+                <div class="topbar-profile">
+                    <div class="profile-info">
+                        <p class="name">Aanya Nair</p>
+                        <span class="role">B.Tech CSE</span>
+                    </div>
+                    <div class="avatar">AN</div>
+                </div>
+            </header>
+            <main class="content">
+                <section class="cards-grid mini">
+                    <article class="card">
+                        <p>Casual Leave Balance</p>
+                        <h2>06 Days</h2>
+                    </article>
+                    <article class="card">
+                        <p>Medical Leave Balance</p>
+                        <h2>12 Days</h2>
+                    </article>
+                    <article class="card">
+                        <p>On Duty Balance</p>
+                        <h2>04 Days</h2>
+                    </article>
+                </section>
+
+                <section class="split-grid">
+                    <div class="panel">
+                        <div class="panel-header">
+                            <h3>Apply for Leave</h3>
+                        </div>
+                        <form class="form-grid" data-validate="true" data-message-target="#leave-message">
+                            <div class="form-group">
+                                <label for="leaveType">Type</label>
+                                <select id="leaveType" required>
+                                    <option value="">Select Type</option>
+                                    <option value="casual">Casual</option>
+                                    <option value="medical">Medical</option>
+                                    <option value="onduty">On Duty</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="leaveFrom">From</label>
+                                <input type="date" id="leaveFrom" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="leaveTo">To</label>
+                                <input type="date" id="leaveTo" required>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="leaveReason">Reason</label>
+                                <textarea id="leaveReason" rows="3" required></textarea>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="leaveDoc">Upload Document</label>
+                                <input type="file" id="leaveDoc" accept=".pdf,.jpg,.png">
+                            </div>
+                            <p class="form-message" id="leave-message"></p>
+                            <div class="form-actions">
+                                <button class="btn primary-btn" type="submit">Submit Request</button>
+                                <button class="btn ghost-btn" type="reset">Reset</button>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="panel">
+                        <div class="panel-header">
+                            <h3>Leave History</h3>
+                        </div>
+                        <div class="responsive-table">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Dates</th>
+                                        <th>Type</th>
+                                        <th>Days</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>12-13 Nov</td>
+                                        <td>Casual</td>
+                                        <td>2</td>
+                                        <td><span class="badge success">Approved</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>03 Oct</td>
+                                        <td>On Duty</td>
+                                        <td>1</td>
+                                        <td><span class="badge warning">Pending</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>18 Sep</td>
+                                        <td>Medical</td>
+                                        <td>3</td>
+                                        <td><span class="badge danger">Rejected</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p class="view-note">All records are view-only. Contact mentor for edits.</p>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
+

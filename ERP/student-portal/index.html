@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal | Login</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style/style.css">
+</head>
+
+<body class="auth-page" data-page="login">
+    <div class="auth-wrapper">
+        <div class="auth-card">
+            <div class="auth-header">
+                <h1>Student Portal</h1>
+                <p>Access academics, submissions, and notifications in one place.</p>
+            </div>
+            <form class="auth-form" data-validate="true" data-message-target="#login-message">
+                <div class="form-group">
+                    <label for="registerNumber">Register Number</label>
+                    <input type="text" id="registerNumber" placeholder="e.g., 21CSE045" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" placeholder="Enter password" required>
+                </div>
+                <p class="form-message" id="login-message"></p>
+                <button type="submit" class="btn primary-btn">Login</button>
+                <p class="auth-hint">Demo mode: click login to continue.</p>
+            </form>
+        </div>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
+

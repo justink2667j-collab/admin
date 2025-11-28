@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal | Marks</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+
+<body data-page="marks">
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="brand">
+                <span>Student</span>
+                <strong>Portal</strong>
+            </div>
+            <nav class="nav">
+                <a class="nav-link" data-page="dashboard" href="../dashboard.html">Dashboard</a>
+                <a class="nav-link" data-page="profile" href="profile.html">Profile</a>
+                <a class="nav-link" data-page="subjects" href="subjects.html">Subjects</a>
+                <a class="nav-link" data-page="attendance" href="attendance.html">Attendance</a>
+                <a class="nav-link" data-page="assignments" href="assignments.html">Assignments</a>
+                <a class="nav-link" data-page="materials" href="materials.html">Study Materials</a>
+                <a class="nav-link" data-page="marks" href="marks.html">Marks</a>
+                <a class="nav-link" data-page="timetable" href="timetable.html">Timetable</a>
+                <a class="nav-link" data-page="certificates" href="certificates.html">Certificates</a>
+                <a class="nav-link" data-page="query" href="query.html">Query Box</a>
+                <a class="nav-link" data-page="leave" href="leave.html">Leave</a>
+                <a class="nav-link" data-page="notifications" href="notifications.html">Notifications</a>
+            </nav>
+            <div class="sidebar-footer">
+                <a class="btn ghost-btn" href="../index.html">Logout</a>
+            </div>
+        </aside>
+        <div class="main-section">
+            <header class="topbar">
+                <button id="menu-toggle" aria-label="Toggle sidebar">
+                    <span class="menu-icon"></span>
+                </button>
+                <div class="page-title">
+                    <h1>Marks & Performance</h1>
+                    <p>View assessments and grade trends</p>
+                </div>
+                <div class="topbar-profile">
+                    <div class="profile-info">
+                        <p class="name">Aanya Nair</p>
+                        <span class="role">B.Tech CSE</span>
+                    </div>
+                    <div class="avatar">AN</div>
+                </div>
+            </header>
+            <main class="content">
+                <section class="panel">
+                    <div class="panel-header">
+                        <h3>Grade Report</h3>
+                        <button class="btn secondary-btn btn-small" type="button">Download PDF</button>
+                    </div>
+                    <div class="responsive-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Subject</th>
+                                    <th>Internal</th>
+                                    <th>Model Exam</th>
+                                    <th>Lab / Viva</th>
+                                    <th>Final Grade</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Artificial Intelligence</td>
+                                    <td>48 / 50</td>
+                                    <td>92 / 100</td>
+                                    <td>24 / 25</td>
+                                    <td>A+</td>
+                                </tr>
+                                <tr>
+                                    <td>Operating Systems</td>
+                                    <td>45 / 50</td>
+                                    <td>88 / 100</td>
+                                    <td>22 / 25</td>
+                                    <td>A</td>
+                                </tr>
+                                <tr>
+                                    <td>DBMS</td>
+                                    <td>46 / 50</td>
+                                    <td>85 / 100</td>
+                                    <td>23 / 25</td>
+                                    <td>A</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section class="panel">
+                    <div class="panel-header">
+                        <h3>Performance Trend</h3>
+                    </div>
+                    <div class="graph">
+                        <div class="bars">
+                            <div class="bar" style="height: 90%">
+                                <span>IA1</span>
+                            </div>
+                            <div class="bar" style="height: 88%">
+                                <span>IA2</span>
+                            </div>
+                            <div class="bar" style="height: 92%">
+                                <span>Model</span>
+                            </div>
+                            <div class="bar" style="height: 95%">
+                                <span>Final</span>
+                            </div>
+                        </div>
+                        <p class="view-note">Graph is illustrative and updates with official uploads.</p>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
+

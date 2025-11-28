@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Portal | Profile</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+
+<body data-page="profile" class="theme-light">
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="brand">
+                <strong>Admin</strong>
+                <span>Control</span>
+            </div>
+            <nav class="nav">
+                <a class="nav-link" data-page="dashboard" href="../dashboard.html">Dashboard</a>
+                <a class="nav-link" data-page="profile" href="profile.html">Profile</a>
+                <a class="nav-link" data-page="faculty" href="faculty.html">Faculty</a>
+                <a class="nav-link" data-page="students" href="students.html">Students</a>
+                <a class="nav-link" data-page="subjects" href="subjects.html">Subjects</a>
+                <a class="nav-link" data-page="attendance" href="attendance.html">Attendance</a>
+                <a class="nav-link" data-page="assignments" href="assignments.html">Assignments</a>
+                <a class="nav-link" data-page="materials" href="materials.html">Materials</a>
+                <a class="nav-link" data-page="marks" href="marks.html">Marks</a>
+                <a class="nav-link" data-page="timetable" href="timetable.html">Timetable</a>
+                <a class="nav-link" data-page="certificates" href="certificates.html">Certificates</a>
+                <a class="nav-link" data-page="query" href="query.html">Query Box</a>
+                <a class="nav-link" data-page="leave" href="leave.html">Leave</a>
+                <a class="nav-link" data-page="notifications" href="notifications.html">Notifications</a>
+                <a class="nav-link" data-page="settings" href="settings.html">Settings</a>
+            </nav>
+            <div class="sidebar-footer">
+                <a class="btn danger-btn" href="../index.html">Logout</a>
+            </div>
+        </aside>
+        <div class="main-section">
+            <header class="topbar">
+                <button id="menu-toggle" aria-label="Toggle sidebar">
+                    <span class="menu-icon"></span>
+                </button>
+                <div class="page-title">
+                    <h1>Admin Profile</h1>
+                    <p>Manage information and security settings</p>
+                </div>
+                <div class="topbar-profile">
+                    <div class="profile-info">
+                        <p class="name">Admin - Neha Rao</p>
+                        <span class="role">Super Administrator</span>
+                    </div>
+                    <div class="avatar">NR</div>
+                </div>
+            </header>
+            <main class="content">
+                <section class="profile-grid">
+                    <div class="panel">
+                        <div class="panel-header">
+                            <h3>Personal Details</h3>
+                        </div>
+                        <form class="form-grid" data-validate="true">
+                            <div class="form-group">
+                                <label for="fullName">Full Name</label>
+                                <input type="text" id="fullName" value="Neha Rao" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" value="neha.rao@university.edu" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone</label>
+                                <input type="tel" id="phone" value="+91 98450 11223" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="department">Department</label>
+                                <input type="text" id="department" value="Administration" required>
+                            </div>
+                            <div class="form-actions">
+                                <button class="btn primary-btn" type="submit">Save Changes</button>
+                                <button class="btn ghost-btn" type="reset">Reset</button>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="panel">
+                        <div class="panel-header">
+                            <h3>Profile Photo</h3>
+                        </div>
+                        <div class="upload-box">
+                            <div class="avatar large">NR</div>
+                            <p>Upload a 400x400 portrait image (JPG/PNG).</p>
+                            <input type="file" id="photoUpload" accept="image/*">
+                            <button class="btn secondary-btn">Upload Photo</button>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="panel">
+                    <div class="panel-header">
+                        <h3>Security</h3>
+                    </div>
+                    <form class="form-grid" data-validate="true">
+                        <div class="form-group">
+                            <label for="currentPassword">Current Password</label>
+                            <input type="password" id="currentPassword" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="newPassword">New Password</label>
+                            <input type="password" id="newPassword" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="confirmPassword">Confirm Password</label>
+                            <input type="password" id="confirmPassword" required>
+                        </div>
+                        <div class="form-actions">
+                            <button class="btn primary-btn" type="submit">Update Password</button>
+                        </div>
+                    </form>
+                </section>
+            </main>
+        </div>
+    </div>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
+

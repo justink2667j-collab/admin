@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal | Profile</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+
+<body data-page="profile">
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="brand">
+                <span>Student</span>
+                <strong>Portal</strong>
+            </div>
+            <nav class="nav">
+                <a class="nav-link" data-page="dashboard" href="../dashboard.html">Dashboard</a>
+                <a class="nav-link" data-page="profile" href="profile.html">Profile</a>
+                <a class="nav-link" data-page="subjects" href="subjects.html">Subjects</a>
+                <a class="nav-link" data-page="attendance" href="attendance.html">Attendance</a>
+                <a class="nav-link" data-page="assignments" href="assignments.html">Assignments</a>
+                <a class="nav-link" data-page="materials" href="materials.html">Study Materials</a>
+                <a class="nav-link" data-page="marks" href="marks.html">Marks</a>
+                <a class="nav-link" data-page="timetable" href="timetable.html">Timetable</a>
+                <a class="nav-link" data-page="certificates" href="certificates.html">Certificates</a>
+                <a class="nav-link" data-page="query" href="query.html">Query Box</a>
+                <a class="nav-link" data-page="leave" href="leave.html">Leave</a>
+                <a class="nav-link" data-page="notifications" href="notifications.html">Notifications</a>
+            </nav>
+            <div class="sidebar-footer">
+                <a class="btn ghost-btn" href="../index.html">Logout</a>
+            </div>
+        </aside>
+        <div class="main-section">
+            <header class="topbar">
+                <button id="menu-toggle" aria-label="Toggle sidebar">
+                    <span class="menu-icon"></span>
+                </button>
+                <div class="page-title">
+                    <h1>Student Profile</h1>
+                    <p>View personal & academic information</p>
+                </div>
+                <div class="topbar-profile">
+                    <div class="profile-info">
+                        <p class="name">Aanya Nair</p>
+                        <span class="role">Reg. No: 21CSE045</span>
+                    </div>
+                    <div class="avatar">AN</div>
+                </div>
+            </header>
+            <main class="content">
+                <section class="profile-grid">
+                    <div class="panel">
+                        <div class="panel-header">
+                            <h3>Personal Details</h3>
+                        </div>
+                        <div class="detail-list">
+                            <div>
+                                <span>Full Name</span>
+                                <strong>Aanya Nair</strong>
+                            </div>
+                            <div>
+                                <span>Register Number</span>
+                                <strong>21CSE045</strong>
+                            </div>
+                            <div>
+                                <span>Email Address</span>
+                                <strong>aanya.nair@university.edu</strong>
+                            </div>
+                            <div>
+                                <span>Contact Number</span>
+                                <strong>+91 98940 12345</strong>
+                            </div>
+                            <div>
+                                <span>Address</span>
+                                <strong>Trivandrum, Kerala</strong>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="panel view-only">
+                        <div class="panel-header">
+                            <h3>Profile Photo</h3>
+                        </div>
+                        <div class="upload-box">
+                            <div class="avatar large">AN</div>
+                            <p>This section is view only. Contact admin for updates.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="panel">
+                    <div class="panel-header">
+                        <h3>Academic Details</h3>
+                    </div>
+                    <div class="responsive-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Program</th>
+                                    <th>Department</th>
+                                    <th>Semester</th>
+                                    <th>Batch</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>B.Tech</td>
+                                    <td>Computer Science</td>
+                                    <td>5th Semester</td>
+                                    <td>2021 - 2025</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="view-note">Profile is read-only. For corrections, raise a query via the support desk.</p>
+                </section>
+            </main>
+        </div>
+    </div>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
+

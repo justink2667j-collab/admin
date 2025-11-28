@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Portal | Settings</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+
+<body data-page="settings">
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="brand">
+                <strong>Admin</strong>
+                <span>Control</span>
+            </div>
+            <nav class="nav">
+                <a class="nav-link" data-page="dashboard" href="../dashboard.html">Dashboard</a>
+                <a class="nav-link" data-page="profile" href="profile.html">Profile</a>
+                <a class="nav-link" data-page="faculty" href="faculty.html">Faculty</a>
+                <a class="nav-link" data-page="students" href="students.html">Students</a>
+                <a class="nav-link" data-page="subjects" href="subjects.html">Subjects</a>
+                <a class="nav-link" data-page="attendance" href="attendance.html">Attendance</a>
+                <a class="nav-link" data-page="assignments" href="assignments.html">Assignments</a>
+                <a class="nav-link" data-page="materials" href="materials.html">Materials</a>
+                <a class="nav-link" data-page="marks" href="marks.html">Marks</a>
+                <a class="nav-link" data-page="timetable" href="timetable.html">Timetable</a>
+                <a class="nav-link" data-page="certificates" href="certificates.html">Certificates</a>
+                <a class="nav-link" data-page="query" href="query.html">Query Box</a>
+                <a class="nav-link" data-page="leave" href="leave.html">Leave</a>
+                <a class="nav-link" data-page="notifications" href="notifications.html">Notifications</a>
+                <a class="nav-link" data-page="settings" href="settings.html">Settings</a>
+            </nav>
+            <div class="sidebar-footer">
+                <a class="btn danger-btn" href="../index.html">Logout</a>
+            </div>
+        </aside>
+        <div class="main-section">
+            <header class="topbar">
+                <button id="menu-toggle" aria-label="Toggle sidebar">
+                    <span class="menu-icon"></span>
+                </button>
+                <div class="page-title">
+                    <h1>System Settings</h1>
+                    <p>Customize UI theme, layout, and reset data</p>
+                </div>
+                <div class="topbar-profile">
+                    <div class="profile-info">
+                        <p class="name">Admin - Neha Rao</p>
+                        <span class="role">Super Administrator</span>
+                    </div>
+                    <div class="avatar">NR</div>
+                </div>
+            </header>
+            <main class="content">
+                <section class="panel">
+                    <div class="panel-header">
+                        <h3>Theme & Appearance</h3>
+                    </div>
+                    <form class="form-grid">
+                        <div class="form-group">
+                            <label for="themeSelect">Theme</label>
+                            <select id="themeSelect">
+                                <option value="light">Light</option>
+                                <option value="dark">Dark</option>
+                                <option value="auto">Auto</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="layoutSelect">Dashboard Layout</label>
+                            <select id="layoutSelect">
+                                <option>Wide Cards</option>
+                                <option>Compact Table</option>
+                            </select>
+                        </div>
+                        <div class="form-group full-width">
+                            <label>
+                                <input type="checkbox" id="stickySidebar" checked>
+                                Keep sidebar expanded by default
+                            </label>
+                        </div>
+                        <div class="form-actions">
+                            <button class="btn primary-btn" type="button">Apply Theme</button>
+                        </div>
+                    </form>
+                </section>
+
+                <section class="panel">
+                    <div class="panel-header">
+                        <h3>System Controls</h3>
+                    </div>
+                    <div class="settings-grid">
+                        <div class="setting-card">
+                            <h4>Toggle Sidebar Collapse</h4>
+                            <p>Change how the sidebar behaves on load.</p>
+                            <button class="btn secondary-btn" id="toggleSidebar">Toggle Now</button>
+                        </div>
+                        <div class="setting-card">
+                            <h4>Reset Dummy Data</h4>
+                            <p>Clear locally stored demo data to start fresh.</p>
+                            <button class="btn danger-btn" id="resetData">Reset Data</button>
+                        </div>
+                        <div class="setting-card">
+                            <h4>Notify Users</h4>
+                            <p>Send system-wide maintenance alerts.</p>
+                            <button class="btn primary-btn">Send Alert</button>
+                        </div>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
+

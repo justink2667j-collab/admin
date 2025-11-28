@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Portal | Faculty Management</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+
+<body data-page="faculty" class="theme-light">
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="brand">
+                <strong>Admin</strong>
+                <span>Control</span>
+            </div>
+            <nav class="nav">
+                <a class="nav-link" data-page="dashboard" href="../dashboard.html">Dashboard</a>
+                <a class="nav-link" data-page="profile" href="profile.html">Profile</a>
+                <a class="nav-link" data-page="faculty" href="faculty.html">Faculty</a>
+                <a class="nav-link" data-page="students" href="students.html">Students</a>
+                <a class="nav-link" data-page="subjects" href="subjects.html">Subjects</a>
+                <a class="nav-link" data-page="attendance" href="attendance.html">Attendance</a>
+                <a class="nav-link" data-page="assignments" href="assignments.html">Assignments</a>
+                <a class="nav-link" data-page="materials" href="materials.html">Materials</a>
+                <a class="nav-link" data-page="marks" href="marks.html">Marks</a>
+                <a class="nav-link" data-page="timetable" href="timetable.html">Timetable</a>
+                <a class="nav-link" data-page="certificates" href="certificates.html">Certificates</a>
+                <a class="nav-link" data-page="query" href="query.html">Query Box</a>
+                <a class="nav-link" data-page="leave" href="leave.html">Leave</a>
+                <a class="nav-link" data-page="notifications" href="notifications.html">Notifications</a>
+                <a class="nav-link" data-page="settings" href="settings.html">Settings</a>
+            </nav>
+            <div class="sidebar-footer">
+                <a class="btn danger-btn" href="../index.html">Logout</a>
+            </div>
+        </aside>
+        <div class="main-section">
+            <header class="topbar">
+                <button id="menu-toggle" aria-label="Toggle sidebar">
+                    <span class="menu-icon"></span>
+                </button>
+                <div class="page-title">
+                    <h1>Faculty Management</h1>
+                    <p>Add, edit, or remove faculty members</p>
+                </div>
+                <div class="topbar-profile">
+                    <div class="profile-info">
+                        <p class="name">Admin - Neha Rao</p>
+                        <span class="role">Super Administrator</span>
+                    </div>
+                    <div class="avatar">NR</div>
+                </div>
+            </header>
+            <main class="content">
+                <section class="panel">
+                    <div class="panel-header">
+                        <h3>Add / Edit Faculty</h3>
+                        <div class="panel-actions">
+                            <label class="upload-chip">
+                                <input type="file" id="bulkFaculty" accept=".csv">
+                                Upload Bulk CSV
+                            </label>
+                        </div>
+                    </div>
+                    <form class="form-grid" data-validate="true" data-message-target="#faculty-message">
+                        <input type="hidden" id="facultyId">
+                        <div class="form-group">
+                            <label for="facultyName">Full Name</label>
+                            <input type="text" id="facultyName" placeholder="Dr. Meera Gupta" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="facultyEmail">Email</label>
+                            <input type="email" id="facultyEmail" placeholder="meera.gupta@university.edu" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="facultyDept">Department</label>
+                            <select id="facultyDept" required>
+                                <option value="">Select</option>
+                                <option value="cse">Computer Science</option>
+                                <option value="ece">Electronics</option>
+                                <option value="it">Information Tech</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="facultyPhone">Phone</label>
+                            <input type="tel" id="facultyPhone" placeholder="+91 98xxx" required>
+                        </div>
+                        <div class="form-actions">
+                            <button class="btn primary-btn" type="submit">Save Faculty</button>
+                            <button class="btn ghost-btn" type="reset">Clear</button>
+                        </div>
+                        <p class="form-message" id="faculty-message"></p>
+                    </form>
+                </section>
+
+                <section class="panel">
+                    <div class="panel-header">
+                        <h3>Faculty Directory</h3>
+                        <div class="panel-actions">
+                            <input type="search" class="input-chip" placeholder="Search faculty">
+                            <select class="input-chip">
+                                <option value="">Filter Department</option>
+                                <option value="cse">CSE</option>
+                                <option value="ece">ECE</option>
+                                <option value="it">IT</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="responsive-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>Email</th>
+                                    <th>Department</th>
+                                    <th>Phone</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="faculty-table">
+                                <tr>
+                                    <td>Dr. Meera Gupta</td>
+                                    <td>meera.gupta@university.edu</td>
+                                    <td>CSE</td>
+                                    <td>+91 98765 44001</td>
+                                    <td>
+                                        <button class="btn secondary-btn btn-small" data-action="edit">Edit</button>
+                                        <button class="btn ghost-btn btn-small" data-action="delete">Delete</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Prof. Jatin Verma</td>
+                                    <td>jatin.verma@university.edu</td>
+                                    <td>IT</td>
+                                    <td>+91 99880 12034</td>
+                                    <td>
+                                        <button class="btn secondary-btn btn-small" data-action="edit">Edit</button>
+                                        <button class="btn ghost-btn btn-small" data-action="delete">Delete</button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+    <div class="modal" id="confirm-modal">
+        <div class="modal-content">
+            <header>
+                <h3>Delete Faculty</h3>
+                <button class="modal-close" data-close-modal>&times;</button>
+            </header>
+            <p>Are you sure you want to remove this faculty member from the system?</p>
+            <footer>
+                <button class="btn ghost-btn" data-close-modal>Cancel</button>
+                <button class="btn danger-btn">Delete</button>
+            </footer>
+        </div>
+    </div>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
+

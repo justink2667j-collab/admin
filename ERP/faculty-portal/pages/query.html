@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Portal | Query Box</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+
+<body data-page="query">
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="brand">
+                <span>Faculty</span>
+                <strong>Portal</strong>
+            </div>
+            <nav class="nav">
+                <a class="nav-link" data-page="dashboard" href="../dashboard.html">Dashboard</a>
+                <a class="nav-link" data-page="profile" href="profile.html">Profile</a>
+                <a class="nav-link" data-page="students" href="students.html">Students</a>
+                <a class="nav-link" data-page="attendance" href="attendance.html">Attendance</a>
+                <a class="nav-link" data-page="assignments" href="assignments.html">Assignments</a>
+                <a class="nav-link" data-page="materials" href="materials.html">Study Materials</a>
+                <a class="nav-link" data-page="marks" href="marks.html">Marks</a>
+                <a class="nav-link" data-page="timetable" href="timetable.html">Timetable</a>
+                <a class="nav-link" data-page="certificates" href="certificates.html">Certificates</a>
+                <a class="nav-link" data-page="query" href="query.html">Query Box</a>
+                <a class="nav-link" data-page="leave" href="leave.html">Leave</a>
+                <a class="nav-link" data-page="notifications" href="notifications.html">Notifications</a>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="../index.html" class="btn ghost-btn">Logout</a>
+            </div>
+        </aside>
+        <div class="main-section">
+            <header class="topbar">
+                <button id="menu-toggle" aria-label="Toggle sidebar">
+                    <span class="menu-icon"></span>
+                </button>
+                <div class="page-title">
+                    <h1>Student Query Box</h1>
+                    <p>Respond to student requests and mark queries as resolved</p>
+                </div>
+                <div class="topbar-profile">
+                    <div class="profile-info">
+                        <p class="name">Dr. Priya Sharma</p>
+                        <span class="role">Associate Professor</span>
+                    </div>
+                    <div class="avatar">PS</div>
+                </div>
+            </header>
+            <main class="content">
+                <section class="split-grid">
+                    <div class="panel">
+                        <div class="panel-header">
+                            <h3>Incoming Queries</h3>
+                        </div>
+                        <ul class="query-list">
+                            <li class="query-item">
+                                <div>
+                                    <h4>Aarav Kumar</h4>
+                                    <p>Could you share the reference material for AI Assignment 3?</p>
+                                    <small>Received: 19 Nov · Status: Pending</small>
+                                </div>
+                                <div class="query-actions">
+                                    <button class="btn secondary-btn btn-small">Reply</button>
+                                    <button class="btn ghost-btn btn-small">Mark Resolved</button>
+                                </div>
+                            </li>
+                            <li class="query-item">
+                                <div>
+                                    <h4>Sahana Iyer</h4>
+                                    <p>I need clarification on question 2 of the OS quiz.</p>
+                                    <small>Received: 18 Nov · Status: Open</small>
+                                </div>
+                                <div class="query-actions">
+                                    <button class="btn secondary-btn btn-small">Reply</button>
+                                    <button class="btn ghost-btn btn-small">Mark Resolved</button>
+                                </div>
+                            </li>
+                            <li class="query-item resolved">
+                                <div>
+                                    <h4>Rahul Menon</h4>
+                                    <p>Attendance update request for 12 Nov lab session.</p>
+                                    <small>Resolved: 17 Nov</small>
+                                </div>
+                                <div class="query-actions">
+                                    <span class="badge success">Resolved</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="panel">
+                        <div class="panel-header">
+                            <h3>Reply Template</h3>
+                        </div>
+                        <form class="form-grid" data-validate="true">
+                            <div class="form-group">
+                                <label for="studentName">Student</label>
+                                <input type="text" id="studentName" placeholder="Student Name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="queryTopic">Topic</label>
+                                <input type="text" id="queryTopic" placeholder="Subject / Topic" required>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="queryResponse">Response</label>
+                                <textarea id="queryResponse" rows="4" placeholder="Write your response..." required></textarea>
+                            </div>
+                            <div class="form-actions">
+                                <button class="btn primary-btn" type="submit">Send Reply</button>
+                                <button class="btn ghost-btn" type="reset">Clear</button>
+                            </div>
+                        </form>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
+

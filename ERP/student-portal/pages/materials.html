@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal | Study Materials</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+
+<body data-page="materials">
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="brand">
+                <span>Student</span>
+                <strong>Portal</strong>
+            </div>
+            <nav class="nav">
+                <a class="nav-link" data-page="dashboard" href="../dashboard.html">Dashboard</a>
+                <a class="nav-link" data-page="profile" href="profile.html">Profile</a>
+                <a class="nav-link" data-page="subjects" href="subjects.html">Subjects</a>
+                <a class="nav-link" data-page="attendance" href="attendance.html">Attendance</a>
+                <a class="nav-link" data-page="assignments" href="assignments.html">Assignments</a>
+                <a class="nav-link" data-page="materials" href="materials.html">Study Materials</a>
+                <a class="nav-link" data-page="marks" href="marks.html">Marks</a>
+                <a class="nav-link" data-page="timetable" href="timetable.html">Timetable</a>
+                <a class="nav-link" data-page="certificates" href="certificates.html">Certificates</a>
+                <a class="nav-link" data-page="query" href="query.html">Query Box</a>
+                <a class="nav-link" data-page="leave" href="leave.html">Leave</a>
+                <a class="nav-link" data-page="notifications" href="notifications.html">Notifications</a>
+            </nav>
+            <div class="sidebar-footer">
+                <a class="btn ghost-btn" href="../index.html">Logout</a>
+            </div>
+        </aside>
+        <div class="main-section">
+            <header class="topbar">
+                <button id="menu-toggle" aria-label="Toggle sidebar">
+                    <span class="menu-icon"></span>
+                </button>
+                <div class="page-title">
+                    <h1>Study Materials Library</h1>
+                    <p>Search and download lecture resources</p>
+                </div>
+                <div class="topbar-profile">
+                    <div class="profile-info">
+                        <p class="name">Aanya Nair</p>
+                        <span class="role">B.Tech CSE</span>
+                    </div>
+                    <div class="avatar">AN</div>
+                </div>
+            </header>
+            <main class="content">
+                <section class="panel">
+                    <div class="panel-header">
+                        <h3>Filter Resources</h3>
+                    </div>
+                    <form class="form-grid">
+                        <div class="form-group">
+                            <label for="materialSearch">Search</label>
+                            <input type="search" id="materialSearch" placeholder="Search by topic, subject">
+                        </div>
+                        <div class="form-group">
+                            <label for="materialTypeFilter">Type</label>
+                            <select id="materialTypeFilter">
+                                <option value="">All</option>
+                                <option value="pdf">PDF</option>
+                                <option value="ppt">PPT</option>
+                                <option value="doc">DOC</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="materialSubjectFilter">Subject</label>
+                            <select id="materialSubjectFilter">
+                                <option value="">All Subjects</option>
+                                <option value="ai">AI</option>
+                                <option value="os">OS</option>
+                                <option value="dbms">DBMS</option>
+                            </select>
+                        </div>
+                    </form>
+                </section>
+
+                <section class="materials-list">
+                    <article class="material-card">
+                        <div>
+                            <h4>AI Module 4 Notes</h4>
+                            <p>PDF · Uploaded 18 Nov · Faculty: Dr. Priya Sharma</p>
+                        </div>
+                        <button class="btn secondary-btn btn-small">Download</button>
+                    </article>
+                    <article class="material-card">
+                        <div>
+                            <h4>OS Scheduling Algorithms</h4>
+                            <p>PPT · Uploaded 16 Nov · Faculty: Prof. Jatin Verma</p>
+                        </div>
+                        <button class="btn secondary-btn btn-small">Download</button>
+                    </article>
+                    <article class="material-card">
+                        <div>
+                            <h4>DBMS Normalization Guide</h4>
+                            <p>DOC · Uploaded 15 Nov · Faculty: Dr. Naveen Iyer</p>
+                        </div>
+                        <button class="btn secondary-btn btn-small">Download</button>
+                    </article>
+                </section>
+                <p class="view-note">Uploads handled by faculty. Students have read-only access.</p>
+            </main>
+        </div>
+    </div>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
+

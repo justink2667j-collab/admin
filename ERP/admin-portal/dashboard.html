@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Portal | Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style/style.css">
+</head>
+
+<body data-page="dashboard" class="theme-light">
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="brand">
+                <strong>Admin</strong>
+                <span>Control</span>
+            </div>
+            <nav class="nav">
+                <a class="nav-link" data-page="dashboard" href="dashboard.html">Dashboard</a>
+                <a class="nav-link" data-page="profile" href="pages/profile.html">Profile</a>
+                <a class="nav-link" data-page="faculty" href="pages/faculty.html">Faculty</a>
+                <a class="nav-link" data-page="students" href="pages/students.html">Students</a>
+                <a class="nav-link" data-page="subjects" href="pages/subjects.html">Subjects</a>
+                <a class="nav-link" data-page="attendance" href="pages/attendance.html">Attendance</a>
+                <a class="nav-link" data-page="assignments" href="pages/assignments.html">Assignments</a>
+                <a class="nav-link" data-page="marks" href="pages/marks.html">Marks</a>
+                <a class="nav-link" data-page="timetable" href="pages/timetable.html">Timetable</a>
+                <a class="nav-link" data-page="certificates" href="pages/certificates.html">Certificates</a>
+                <a class="nav-link" data-page="query" href="pages/query.html">Query Box</a>
+                <a class="nav-link" data-page="leave" href="pages/leave.html">Leave</a>
+                <a class="nav-link" data-page="notifications" href="pages/notifications.html">Notifications</a>
+                <a class="nav-link" data-page="settings" href="pages/settings.html">Settings</a>
+            </nav>
+            <div class="sidebar-footer">
+                <button class="btn ghost-btn" id="theme-toggle">Toggle Theme</button>
+                <a class="btn danger-btn" href="index.html">Logout</a>
+            </div>
+        </aside>
+        <div class="main-section">
+            <header class="topbar">
+                <button id="menu-toggle" aria-label="Toggle sidebar">
+                    <span class="menu-icon"></span>
+                </button>
+                <div class="page-title">
+                    <h1>Command Center</h1>
+                    <p>Realtime overview of campus operations</p>
+                </div>
+                <div class="topbar-profile">
+                    <div class="profile-info">
+                        <p class="name">Admin - Neha Rao</p>
+                        <span class="role">Super Administrator</span>
+                    </div>
+                    <div class="avatar">NR</div>
+                </div>
+            </header>
+            <main class="content">
+                <section class="cards-grid analytics">
+                    <article class="card accent" data-counter="1250">
+                        <small>Total Students</small>
+                        <h2>1,250</h2>
+                        <p>+32 this month</p>
+                    </article>
+                    <article class="card accent" data-counter="82">
+                        <small>Total Faculty</small>
+                        <h2>82</h2>
+                        <p>+3 new hires</p>
+                    </article>
+                    <article class="card accent" data-counter="38">
+                        <small>Total Subjects</small>
+                        <h2>38</h2>
+                        <p>Across departments</p>
+                    </article>
+                    <article class="card">
+                        <small>Today's Attendance</small>
+                        <h2>94%</h2>
+                        <p>Last synced 2m ago</p>
+                    </article>
+                    <article class="card">
+                        <small>Pending Assignments</small>
+                        <h2>18</h2>
+                        <p>Need grading</p>
+                    </article>
+                    <article class="card">
+                        <small>Certificate Requests</small>
+                        <h2>11</h2>
+                        <p>Awaiting approval</p>
+                    </article>
+                    <article class="card">
+                        <small>Leave Requests</small>
+                        <h2>07</h2>
+                        <p>3 urgent</p>
+                    </article>
+                    <article class="card">
+                        <small>Notifications</small>
+                        <h2>05</h2>
+                        <p>Unread alerts</p>
+                    </article>
+                </section>
+
+                <section class="split-grid">
+                    <div class="panel">
+                        <div class="panel-header">
+                            <h3>System Statistics</h3>
+                            <button class="dropdown-toggle">More</button>
+                            <div class="dropdown-menu">
+                                <button>Export</button>
+                                <button>Refresh</button>
+                            </div>
+                        </div>
+                        <div class="stat-grid">
+                            <div>
+                                <span>Portal Uptime</span>
+                                <strong>99.98%</strong>
+                            </div>
+                            <div>
+                                <span>Active Sessions</span>
+                                <strong>312</strong>
+                            </div>
+                            <div>
+                                <span>API Latency</span>
+                                <strong>120ms</strong>
+                            </div>
+                            <div>
+                                <span>Storage Used</span>
+                                <strong>68%</strong>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="panel">
+                        <div class="panel-header">
+                            <h3>Recent Activity</h3>
+                        </div>
+                        <ul class="timeline">
+                            <li>
+                                <span>Faculty update</span>
+                                <p>Profile edited for Dr. Meera Gupta</p>
+                            </li>
+                            <li>
+                                <span>Assignment graded</span>
+                                <p>AI Project - Section B</p>
+                            </li>
+                            <li>
+                                <span>Leave approved</span>
+                                <p>Rahul Menon · 2 days</p>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section class="panel">
+                    <div class="panel-header">
+                        <h3>Pending Approvals</h3>
+                    </div>
+                    <div class="responsive-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Type</th>
+                                    <th>Name</th>
+                                    <th>Requested On</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Certificate</td>
+                                    <td>Aditi Sharma</td>
+                                    <td>21 Nov</td>
+                                    <td><span class="badge warning">Pending</span></td>
+                                    <td>
+                                        <button class="btn primary-btn btn-small">Approve</button>
+                                        <button class="btn ghost-btn btn-small">Reject</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Leave</td>
+                                    <td>Vishal Singh</td>
+                                    <td>20 Nov</td>
+                                    <td><span class="badge warning">Review</span></td>
+                                    <td>
+                                        <button class="btn primary-btn btn-small">Approve</button>
+                                        <button class="btn ghost-btn btn-small">Reject</button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+    <div class="modal" id="global-modal">
+        <div class="modal-content">
+            <header>
+                <h3 id="modal-title">Modal Title</h3>
+                <button class="modal-close" data-close-modal>&times;</button>
+            </header>
+            <div class="modal-body"></div>
+            <footer>
+                <button class="btn ghost-btn" data-close-modal>Cancel</button>
+                <button class="btn primary-btn">Confirm</button>
+            </footer>
+        </div>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
+

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Portal | Attendance Management</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+
+<body data-page="attendance">
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="brand">
+                <strong>Admin</strong>
+                <span>Control</span>
+            </div>
+            <nav class="nav">
+                <a class="nav-link" data-page="dashboard" href="../dashboard.html">Dashboard</a>
+                <a class="nav-link" data-page="profile" href="profile.html">Profile</a>
+                <a class="nav-link" data-page="faculty" href="faculty.html">Faculty</a>
+                <a class="nav-link" data-page="students" href="students.html">Students</a>
+                <a class="nav-link" data-page="subjects" href="subjects.html">Subjects</a>
+                <a class="nav-link" data-page="attendance" href="attendance.html">Attendance</a>
+                <a class="nav-link" data-page="assignments" href="assignments.html">Assignments</a>
+                <a class="nav-link" data-page="materials" href="materials.html">Materials</a>
+                <a class="nav-link" data-page="marks" href="marks.html">Marks</a>
+                <a class="nav-link" data-page="timetable" href="timetable.html">Timetable</a>
+                <a class="nav-link" data-page="certificates" href="certificates.html">Certificates</a>
+                <a class="nav-link" data-page="query" href="query.html">Query Box</a>
+                <a class="nav-link" data-page="leave" href="leave.html">Leave</a>
+                <a class="nav-link" data-page="notifications" href="notifications.html">Notifications</a>
+                <a class="nav-link" data-page="settings" href="settings.html">Settings</a>
+            </nav>
+            <div class="sidebar-footer">
+                <a class="btn danger-btn" href="../index.html">Logout</a>
+            </div>
+        </aside>
+        <div class="main-section">
+            <header class="topbar">
+                <button id="menu-toggle" aria-label="Toggle sidebar">
+                    <span class="menu-icon"></span>
+                </button>
+                <div class="page-title">
+                    <h1>Attendance Management</h1>
+                    <p>Track, edit, and upload attendance records</p>
+                </div>
+                <div class="topbar-profile">
+                    <div class="profile-info">
+                        <p class="name">Admin - Neha Rao</p>
+                        <span class="role">Super Administrator</span>
+                    </div>
+                    <div class="avatar">NR</div>
+                </div>
+            </header>
+            <main class="content">
+                <section class="panel">
+                    <div class="panel-header">
+                        <h3>Filters & Upload</h3>
+                        <div class="panel-actions">
+                            <label class="upload-chip">
+                                <input type="file" accept=".csv" id="attendanceUpload">
+                                Upload Attendance CSV
+                            </label>
+                            <button class="btn secondary-btn btn-small">Export PDF</button>
+                            <button class="btn secondary-btn btn-small">Export CSV</button>
+                        </div>
+                    </div>
+                    <form class="form-grid">
+                        <div class="form-group">
+                            <label for="attendanceDate">Date</label>
+                            <input type="date" id="attendanceDate">
+                        </div>
+                        <div class="form-group">
+                            <label for="attendanceSubject">Subject</label>
+                            <select id="attendanceSubject">
+                                <option value="">All</option>
+                                <option>AI</option>
+                                <option>OS</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="attendanceSection">Section</label>
+                            <select id="attendanceSection">
+                                <option value="">All</option>
+                                <option>A</option>
+                                <option>B</option>
+                            </select>
+                        </div>
+                    </form>
+                </section>
+
+                <section class="panel">
+                    <div class="panel-header">
+                        <h3>Attendance Records</h3>
+                    </div>
+                    <div class="responsive-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Subject</th>
+                                    <th>Section</th>
+                                    <th>Present</th>
+                                    <th>Absent</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>20 Nov 2025</td>
+                                    <td>AI</td>
+                                    <td>A</td>
+                                    <td>32</td>
+                                    <td>3</td>
+                                    <td>
+                                        <button class="btn secondary-btn btn-small">Edit</button>
+                                        <button class="btn ghost-btn btn-small">Delete</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>20 Nov 2025</td>
+                                    <td>OS</td>
+                                    <td>B</td>
+                                    <td>30</td>
+                                    <td>5</td>
+                                    <td>
+                                        <button class="btn secondary-btn btn-small">Edit</button>
+                                        <button class="btn ghost-btn btn-small">Delete</button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
+

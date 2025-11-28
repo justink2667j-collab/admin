@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal | Notifications</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+
+<body data-page="notifications">
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="brand">
+                <span>Student</span>
+                <strong>Portal</strong>
+            </div>
+            <nav class="nav">
+                <a class="nav-link" data-page="dashboard" href="../dashboard.html">Dashboard</a>
+                <a class="nav-link" data-page="profile" href="profile.html">Profile</a>
+                <a class="nav-link" data-page="subjects" href="subjects.html">Subjects</a>
+                <a class="nav-link" data-page="attendance" href="attendance.html">Attendance</a>
+                <a class="nav-link" data-page="assignments" href="assignments.html">Assignments</a>
+                <a class="nav-link" data-page="materials" href="materials.html">Study Materials</a>
+                <a class="nav-link" data-page="marks" href="marks.html">Marks</a>
+                <a class="nav-link" data-page="timetable" href="timetable.html">Timetable</a>
+                <a class="nav-link" data-page="certificates" href="certificates.html">Certificates</a>
+                <a class="nav-link" data-page="query" href="query.html">Query Box</a>
+                <a class="nav-link" data-page="leave" href="leave.html">Leave</a>
+                <a class="nav-link" data-page="notifications" href="notifications.html">Notifications</a>
+            </nav>
+            <div class="sidebar-footer">
+                <a class="btn ghost-btn" href="../index.html">Logout</a>
+            </div>
+        </aside>
+        <div class="main-section">
+            <header class="topbar">
+                <button id="menu-toggle" aria-label="Toggle sidebar">
+                    <span class="menu-icon"></span>
+                </button>
+                <div class="page-title">
+                    <h1>Notifications</h1>
+                    <p>View campus announcements and alerts</p>
+                </div>
+                <div class="topbar-profile">
+                    <div class="profile-info">
+                        <p class="name">Aanya Nair</p>
+                        <span class="role">B.Tech CSE</span>
+                    </div>
+                    <div class="avatar">AN</div>
+                </div>
+            </header>
+            <main class="content">
+                <section class="panel">
+                    <div class="panel-header">
+                        <h3>Recent Updates</h3>
+                    </div>
+                    <ul class="notification-stream">
+                        <li>
+                            <div class="badge info">Announcement</div>
+                            <div>
+                                <h4>Sports Day Registration</h4>
+                                <p>Register before 25 Nov to participate in annual sports day events.</p>
+                                <small>20 Nov · 10:00 AM</small>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="badge warning">Deadline</div>
+                            <div>
+                                <h4>OS Assignment Submission</h4>
+                                <p>Upload OS lab report by 20 Nov 5:00 PM.</p>
+                                <small>19 Nov · 04:00 PM</small>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="badge success">Exam</div>
+                            <div>
+                                <h4>Model Exam Schedule</h4>
+                                <p>Download the latest model exam timetable from the portal.</p>
+                                <small>18 Nov · 09:30 AM</small>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="badge info">Timetable</div>
+                            <div>
+                                <h4>Lab Reschedule</h4>
+                                <p>AI Lab moved to Thursday 2:00 PM slot. Update your calendar.</p>
+                                <small>17 Nov · 05:45 PM</small>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+            </main>
+        </div>
+    </div>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
+

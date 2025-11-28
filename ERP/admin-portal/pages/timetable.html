@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Portal | Timetable Management</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+
+<body data-page="timetable">
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="brand">
+                <strong>Admin</strong>
+                <span>Control</span>
+            </div>
+            <nav class="nav">
+                <a class="nav-link" data-page="dashboard" href="../dashboard.html">Dashboard</a>
+                <a class="nav-link" data-page="profile" href="profile.html">Profile</a>
+                <a class="nav-link" data-page="faculty" href="faculty.html">Faculty</a>
+                <a class="nav-link" data-page="students" href="students.html">Students</a>
+                <a class="nav-link" data-page="subjects" href="subjects.html">Subjects</a>
+                <a class="nav-link" data-page="attendance" href="attendance.html">Attendance</a>
+                <a class="nav-link" data-page="assignments" href="assignments.html">Assignments</a>
+                <a class="nav-link" data-page="materials" href="materials.html">Materials</a>
+                <a class="nav-link" data-page="marks" href="marks.html">Marks</a>
+                <a class="nav-link" data-page="timetable" href="timetable.html">Timetable</a>
+                <a class="nav-link" data-page="certificates" href="certificates.html">Certificates</a>
+                <a class="nav-link" data-page="query" href="query.html">Query Box</a>
+                <a class="nav-link" data-page="leave" href="leave.html">Leave</a>
+                <a class="nav-link" data-page="notifications" href="notifications.html">Notifications</a>
+                <a class="nav-link" data-page="settings" href="settings.html">Settings</a>
+            </nav>
+            <div class="sidebar-footer">
+                <a class="btn danger-btn" href="../index.html">Logout</a>
+            </div>
+        </aside>
+        <div class="main-section">
+            <header class="topbar">
+                <button id="menu-toggle" aria-label="Toggle sidebar">
+                    <span class="menu-icon"></span>
+                </button>
+                <div class="page-title">
+                    <h1>Timetable Management</h1>
+                    <p>Create and update weekly and exam timetables</p>
+                </div>
+                <div class="topbar-profile">
+                    <div class="profile-info">
+                        <p class="name">Admin - Neha Rao</p>
+                        <span class="role">Super Administrator</span>
+                    </div>
+                    <div class="avatar">NR</div>
+                </div>
+            </header>
+            <main class="content">
+                <section class="panel">
+                    <div class="panel-header">
+                        <h3>Timetable Controls</h3>
+                        <label class="upload-chip">
+                            <input type="file" id="timetableUpload" accept=".pdf">
+                            Upload Timetable PDF
+                        </label>
+                    </div>
+                    <form class="form-grid">
+                        <div class="form-group">
+                            <label for="timetableClass">Class</label>
+                            <select id="timetableClass">
+                                <option value="">Select</option>
+                                <option>CSE - 3rd Year</option>
+                                <option>IT - 2nd Year</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="timetableDay">Day</label>
+                            <select id="timetableDay">
+                                <option>Monday</option>
+                                <option>Tuesday</option>
+                                <option>Wednesday</option>
+                                <option>Thursday</option>
+                                <option>Friday</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="timetableSlot">Time Slot</label>
+                            <input type="text" id="timetableSlot" placeholder="9:00 - 10:00 AM">
+                        </div>
+                        <div class="form-group">
+                            <label for="timetableSubject">Subject & Faculty</label>
+                            <input type="text" id="timetableSubject" placeholder="AI - Dr. Meera Gupta">
+                        </div>
+                        <div class="form-actions">
+                            <button class="btn primary-btn" type="submit">Add Slot</button>
+                            <button class="btn ghost-btn" type="reset">Clear</button>
+                        </div>
+                    </form>
+                </section>
+
+                <section class="panel timetable-panel">
+                    <div class="panel-header">
+                        <h3>Weekly Timetable</h3>
+                    </div>
+                    <div class="responsive-table">
+                        <table class="timetable-table">
+                            <thead>
+                                <tr>
+                                    <th>Day</th>
+                                    <th>9-10 AM</th>
+                                    <th>10-11 AM</th>
+                                    <th>11-12 PM</th>
+                                    <th>1-2 PM</th>
+                                    <th>2-3 PM</th>
+                                    <th>3-4 PM</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Monday</td>
+                                    <td>AI</td>
+                                    <td>OS</td>
+                                    <td>DBMS</td>
+                                    <td>Break</td>
+                                    <td>AI Lab</td>
+                                    <td>AI Lab</td>
+                                </tr>
+                                <tr>
+                                    <td>Tuesday</td>
+                                    <td>DBMS</td>
+                                    <td>CN</td>
+                                    <td>OS</td>
+                                    <td>Break</td>
+                                    <td>Elective</td>
+                                    <td>Tutorial</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section class="panel">
+                    <div class="panel-header">
+                        <h3>Exam Timetable</h3>
+                    </div>
+                    <div class="responsive-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Subject</th>
+                                    <th>Time</th>
+                                    <th>Venue</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>05 Dec</td>
+                                    <td>AI</td>
+                                    <td>09:30 AM</td>
+                                    <td>Main Block 204</td>
+                                </tr>
+                                <tr>
+                                    <td>07 Dec</td>
+                                    <td>OS</td>
+                                    <td>09:30 AM</td>
+                                    <td>Main Block 202</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
+
